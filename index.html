@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REPASSA Vietnam — Thiết bị và giải pháp cho nhà máy dược</title>
+<meta name="description" content="REPASSA Vietnam (thành lập 2021) đại diện các nhà sản xuất thiết bị dược phẩm: vật tư tiêu hao, linh kiện, thiết bị xử lý, đóng gói và dịch vụ sau bán hàng.">
+<meta name="theme-color" content="#0b1834">
+<script>
+  // đặt giao diện và ngôn ngữ trước khi trang vẽ, tránh nháy màu
+  (() => {
+    const get = k => { try { return localStorage.getItem(k); } catch { return null; } };
+    const r = document.documentElement;
+    r.dataset.theme = get('repassa-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    r.lang = get('repassa-ngon-ngu') === 'en' ? 'en' : 'vi'; // mặc định: tiếng Việt
+  })();
+</script>
+<link rel="icon" href="img/i1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/three/kit.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung</a>
+
+<header class="top" id="top">
+  <a class="brand" href="#top" aria-label="REPASSA Vietnam, về đầu trang">
+    <img src="img/i1.webp" alt="" width="40" height="40">
+    <span>REPASSA <em>Vietnam</em></span>
+  </a>
+  <nav id="nav" aria-label="Chính">
+    <a href="#gioi-thieu">Giới thiệu</a>
+    <a href="#pham-vi">Phạm vi</a>
+    <a href="#doi-tac">Đối tác</a>
+    <a href="#du-an">Dự án</a>
+    <a href="#dich-vu">Dịch vụ</a>
+    <a class="nav-cta" href="#lien-he">Liên hệ</a>
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Ngôn ngữ">
+      <button type="button" data-lang="vi" lang="vi" aria-label="Tiếng Việt">VI</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+    </div>
+    <button type="button" class="theme-btn" id="themeBtn">
+      <svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></g></svg>
+    </button>
+    <button type="button" class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO: chuyến bay 3D theo thao tác cuộn (assets/three/plant-flight) -->
+<section class="flight" data-three-track data-three-touch="pin" data-three-min="1" aria-label="Giới thiệu REPASSA">
+  <div class="three-stage">
+    <div class="three flight-view" data-three="plant-flight" data-three-stage="off" data-three-poster="assets/three/plant-flight/poster.webp"></div>
+    <div class="shade" aria-hidden="true"></div>
+    <p class="wordmark" aria-hidden="true">REPASSA</p>
+
+    <div class="cap cap-hero" data-three-caption="0 0.1">
+      <h1>Thiết bị và giải pháp cho nhà máy dược</h1>
+      <p>Cung cấp, lắp đặt, nghiệm thu và bảo trì tại Việt Nam.</p>
+      <div class="actions">
+        <a class="btn btn-light" href="#lien-he">Liên hệ tư vấn</a>
+        <a class="btn btn-ghost" href="#du-an">Xem dự án đã làm</a>
+      </div>
+    </div>
+    <div class="cap" data-three-caption="0.365 0.45" data-three-in="0.025" data-three-out="0.02">
+      <h2>Thiết bị xử lý</h2>
+      <p>Hệ thống nước tinh khiết, tủ cách ly, máy đông khô, máy sấy tầng sôi.</p>
+    </div>
+    <div class="cap" data-three-caption="0.485 0.625" data-three-in="0.025" data-three-out="0.02">
+      <h2>Linh kiện và vật tư</h2>
+      <p>Màng van, gioăng, ống mềm, bộ chày cối. Kéo để xoay van.</p>
+    </div>
+    <div class="cap" data-three-caption="0.715 0.8" data-three-in="0.025" data-three-out="0.02">
+      <h2>Nước tinh khiết</h2>
+      <p>RO, EDI, chưng cất và hơi tinh khiết, kèm hệ thống phân phối tuần hoàn.</p>
+    </div>
+    <div class="cap" data-three-caption="0.86 1" data-three-in="0.025" data-three-out="0.02">
+      <h2>Chiết rót và đóng gói</h2>
+      <p>Từ lọ, ống thuốc, vỉ đến đóng hộp, dán nhãn và truy xuất nguồn gốc.</p>
+    </div>
+
+    <div class="scroll-hint" aria-hidden="true">Cuộn để bay vào nhà máy</div>
+    <div class="progress" aria-hidden="true"><i></i></div>
+  </div>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="about" id="gioi-thieu">
+  <div class="wrap about-grid">
+    <div>
+      <h2>Đại diện các nhà sản xuất thiết bị từ năm 2021</h2>
+      <p>REPASSA Vietnam đại diện cho các nhà sản xuất thiết bị trong tiện ích công nghiệp, quy trình sản xuất, chiết rót và đóng gói, linh kiện và vật tư tiêu hao. Chúng tôi cung cấp cả dịch vụ sau bán hàng và chế độ hậu mãi.</p>
+    </div>
+    <div>
+      <dl class="stats">
+        <div><dt>Năm thành lập</dt><dd>2021</dd></div>
+        <div><dt>Dòng sản phẩm đại lý độc quyền</dt><dd data-count="partners">16</dd></div>
+        <div><dt>Khách hàng tiêu biểu</dt><dd data-count="customers">21</dd></div>
+        <div><dt>Thiết bị và hệ thống trong mục dự án</dt><dd data-count="projects">21</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 3. SCOPE: 3D ring -->
+<section class="scope" id="pham-vi">
+  <div class="wrap">
+    <h2>Phạm vi cung cấp</h2>
+    <p class="intro">Năm nhóm, đi cùng một đội kỹ thuật lắp đặt và bảo trì. Xoay vòng để xem từng nhóm.</p>
+  </div>
+  <div class="ring-wrap">
+    <div class="ring-viewport" id="ringViewport">
+      <div class="ring" id="ring"></div>
+    </div>
+    <div class="ring-controls">
+      <button class="round" id="ringPrev" aria-label="Nhóm trước">‹</button>
+      <div class="ring-tabs" id="ringTabs" role="tablist" aria-label="Nhóm sản phẩm"></div>
+      <button class="round" id="ringNext" aria-label="Nhóm sau">›</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="scope-detail" id="scopeDetail" role="tabpanel" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- 4. PARTNERS -->
+<section class="partners" id="doi-tac">
+  <div class="wrap">
+    <h2>Đại lý độc quyền của 16 nhà cung cấp</h2>
+    <p class="intro">Mỗi thương hiệu đảm nhận một khâu trong nhà máy. Đây là danh sách theo hồ sơ năng lực 2026.</p>
+    <ul class="partner-grid" id="partnerGrid"></ul>
+  </div>
+</section>
+
+<!-- 5. FEATURE: water system video -->
+<section class="feature">
+  <div class="wrap feature-grid">
+    <div class="feature-media">
+      <video src="img/water.mp4" poster="img/i93.webp" muted loop playsinline preload="none" controls aria-label="Video hệ thống nước tinh khiết tại nhà máy Medochemie"></video>
+    </div>
+    <div class="feature-copy">
+      <h2>Nước tinh khiết là phần chúng tôi làm nhiều nhất</h2>
+      <p>RO đơn, RO kép, EDI, chưng cất và hơi tinh khiết — thiết kế cùng hệ thống điều khiển phân phối và tuần hoàn đường ống.</p>
+      <ul class="facts">
+        <li><b>4.000 L/giờ</b> RO kép + EDI kép, kèm 2 hệ RO đơn + EDI 1.000 L/giờ</li>
+        <li><b>2.500 L/giờ</b> máy chưng cất nước, cùng máy tạo hơi tinh khiết 1.000 kg/giờ</li>
+        <li><b>3 × 500 L/giờ</b> RO kép + EDI cho Stella</li>
+      </ul>
+      <a class="text-link" href="#du-an" data-filter-go="water">Xem 7 dự án nước tinh khiết</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. PROJECTS -->
+<section class="projects" id="du-an">
+  <div class="wrap">
+    <h2>Dự án của chúng tôi</h2>
+    <p class="intro">Thiết bị đã bàn giao cho các nhà máy dược tại Việt Nam, kèm thông số chính.</p>
+    <div class="filters" id="filters" role="group" aria-label="Lọc dự án"></div>
+    <ul class="project-grid" id="projectGrid"></ul>
+  </div>
+</section>
+
+<!-- 7. SERVICES -->
+<section class="services" id="dich-vu">
+  <div class="wrap">
+    <div class="services-head">
+      <img src="img/i36.webp" alt="REPASSA Care" width="454" height="229" loading="lazy">
+      <div>
+        <h2>Dịch vụ sau bán hàng</h2>
+        <p>Đội ngũ kỹ thuật có trình độ chuyên môn cao, giàu kinh nghiệm, theo thiết bị từ lúc vào nhà máy đến suốt vòng đời vận hành.</p>
+      </div>
+    </div>
+    <ol class="steps" id="steps">
+      <li><img src="img/i35.webp" alt="Kỹ thuật viên lắp đặt bồn inox trong xưởng" loading="lazy"><h3>Lắp đặt</h3><p>Vận chuyển, định vị và đấu nối thiết bị tại nhà máy.</p></li>
+      <li><img src="img/i29.webp" alt="Chạy thử tủ cách ly cùng khách hàng" loading="lazy"><h3>Chạy thử &amp; nghiệm thu</h3><p>Chạy thử cùng khách hàng trước khi bàn giao.</p></li>
+      <li><img src="img/i32.webp" alt="Hướng dẫn vận hành thiết bị cho nhân viên nhà máy" loading="lazy"><h3>Đào tạo &amp; hướng dẫn</h3><p>Hướng dẫn vận hành cho đội ngũ của nhà máy.</p></li>
+      <li><img src="img/i28.webp" alt="Kỹ thuật viên bảo trì tủ điện" loading="lazy"><h3>Bảo hành / bảo trì</h3><p>Bảo hành theo cam kết, bảo trì định kỳ.</p></li>
+      <li><img src="img/i33.webp" alt="Đội kỹ thuật kiểm tra thiết bị cùng khách hàng" loading="lazy"><h3>Dịch vụ sau bán hàng</h3><p>Hỗ trợ kỹ thuật và phụ tùng sau khi vận hành.</p></li>
+    </ol>
+    <p class="small">Hình ảnh hiện trường từ hồ sơ năng lực REPASSA.</p>
+  </div>
+</section>
+
+<!-- 8. CUSTOMERS -->
+<section class="customers">
+  <div class="wrap">
+    <h2>Khách hàng của chúng tôi</h2>
+    <ul class="logo-wall" id="logoWall"></ul>
+  </div>
+</section>
+
+<!-- 9. CONTACT -->
+<section class="contact" id="lien-he">
+  <div class="wrap">
+    <h2>Cho chúng tôi biết dây chuyền của bạn cần gì</h2>
+    <div class="contact-panel">
+      <address class="contact-info">
+        <p class="company">CÔNG TY TNHH REPASSA VIETNAM</p>
+        <dl>
+          <div>
+            <dt>Điện thoại</dt>
+            <dd><a class="big" href="tel:+84987483732">+84 98 748 3732</a></dd>
+          </div>
+          <div>
+            <dt>Email</dt>
+            <dd><a class="mail" href="mailto:adminsalesvn@REPASSA.com">adminsalesvn@<wbr>REPASSA.com</a>
+              <button class="copy" type="button" data-copy="adminsalesvn@REPASSA.com" aria-live="polite">Sao chép</button></dd>
+          </div>
+          <div>
+            <dt>Địa chỉ</dt>
+            <dd>331/70/101D Đường Phan Huy Ích, Phường An Hội Tây, TP. Hồ Chí Minh, Việt Nam
+              <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=331%2F70%2F101D%20Phan%20Huy%20%C3%8Dch%2C%20An%20H%E1%BB%99i%20T%C3%A2y%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh" target="_blank" rel="noopener">Mở bản đồ</a></dd>
+          </div>
+        </dl>
+      </address>
+      <form class="contact-form" id="contactForm">
+        <div class="two">
+          <label>Họ tên<input name="name" autocomplete="name" required></label>
+          <label>Công ty<input name="company" autocomplete="organization"></label>
+        </div>
+        <label>Quan tâm đến<select name="topic" id="contactTopic"></select></label>
+        <label>Nội dung<textarea name="msg" rows="4" required placeholder="Thiết bị, công suất, thời gian dự kiến"></textarea></label>
+        <button class="btn btn-navy" type="submit">Soạn email gửi REPASSA</button>
+        <p class="form-note" id="formNote" role="status">Nút này mở ứng dụng email của bạn với nội dung đã điền sẵn.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2026 Công ty TNHH REPASSA Vietnam</p>
+    <a href="#top">Về đầu trang</a>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle">
+  <button class="dlg-close" id="dlgClose" aria-label="Đóng">×</button>
+  <div id="dlgBody"></div>
+</dialog>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js?v=2"></script>
+<script type="module">
+  import { mountAll } from './assets/three/kit.js';
+  // ảnh tĩnh dọc cho màn hình hẹp (trước khung 3D đầu tiên, và khi không có WebGL)
+  if (innerWidth / innerHeight < 0.8) document.querySelector('[data-three]').setAttribute('data-three-poster', 'assets/three/plant-flight/poster-portrait.webp');
+  mountAll();
+</script>
+</body>
+</html>
